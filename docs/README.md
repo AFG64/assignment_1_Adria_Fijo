@@ -35,7 +35,7 @@ The searchable [original brief](assignment-2/BRIEF.txt) is historical; the curre
 brief and guide supersede its shared-class subscription/Static Web App plan.
 The root system.schema.json is the supplied official schema, not a custom one.
 
-## Assignment 1 and student-owned deliverables
+## Reports and process records
 
 - [Legacy application instructions](assignment-1/README.md).
 - [Original brief](../assignment_1.md), [project plan](PROJECT_PLAN.md),
@@ -44,7 +44,8 @@ The root system.schema.json is the supplied official schema, not a custom one.
   [PDF](../output/pdf/picky-assignment-1-report.pdf).
 - [Architecture decisions](../ADR.md) and [AI usage records](../AI_USAGE.md).
 
-The reports and process records are student-owned and are not rewritten by these
-technical guides. The local working roadmap/instructions remain local; consult
-them when continuing the assignment. The populated 001 before bundle was approved;
-after the first 002 deployment, pause for paired after evidence before another release.
+The [submission access page](assignment-2/SUBMISSION.md) links the report,
+evidence, live system, version metadata and graded source. Assignment 2 records
+were drafted with disclosed Codex assistance and approved by the student on
+29 November. The Assignment 1 report is unchanged. Local preparation notes,
+working roadmap and temporary renders are excluded from publication.

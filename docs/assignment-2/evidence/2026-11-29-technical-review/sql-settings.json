@@ -1,0 +1,32 @@
+[
+  {
+    "autoPause": 60,
+    "capacity": 1,
+    "exhaustion": "AutoPause",
+    "free": true,
+    "minCapacity": 0.5,
+    "name": "afijo-ieu2024-dining-db",
+    "status": "Resuming",
+    "tier": "GeneralPurpose"
+  },
+  {
+    "autoPause": 60,
+    "capacity": 1,
+    "exhaustion": "AutoPause",
+    "free": true,
+    "minCapacity": 0.5,
+    "name": "afijo-ieu2024-restaurants-db",
+    "status": "Online",
+    "tier": "GeneralPurpose"
+  },
+  {
+    "autoPause": null,
+    "capacity": 4,
+    "exhaustion": null,
+    "free": null,
+    "minCapacity": null,
+    "name": "master",
+    "status": "Online",
+    "tier": "System"
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "checked_at": "2026-11-29T21:52:21.438857+00:00",
+  "requests": [
+    {
+      "url": "https://afijoieu2024ui.z28.web.core.windows.net/release.json",
+      "status": 200,
+      "attempt": 1,
+      "cors": null
+    },
+    {
+      "url": "https://afijo-ieu2024-restaurants.wonderfulsmoke-a09dc47c.francecentral.azurecontainerapps.io/health",
+      "status": 200,
+      "attempt": 1,
+      "cors": "https://afijoieu2024ui.z28.web.core.windows.net"
+    },
+    {
+      "url": "https://afijo-ieu2024-dining.wonderfulsmoke-a09dc47c.francecentral.azurecontainerapps.io/health",
+      "status": 200,
+      "attempt": 1,
+      "cors": "https://afijoieu2024ui.z28.web.core.windows.net"
+    },
+    {
+      "url": "https://afijo-ieu2024-restaurants.wonderfulsmoke-a09dc47c.francecentral.azurecontainerapps.io/restaurants/15",
+      "status": 200,
+      "attempt": 1,
+      "cors": "https://afijoieu2024ui.z28.web.core.windows.net"
+    },
+    {
+      "url": "https://afijo-ieu2024-restaurants.wonderfulsmoke-a09dc47c.francecentral.azurecontainerapps.io/saved-restaurants/1",
+      "status": 200,
+      "attempt": 1,
+      "cors": "https://afijoieu2024ui.z28.web.core.windows.net"
+    },
+    {
+      "url": "https://afijo-ieu2024-dining.wonderfulsmoke-a09dc47c.francecentral.azurecontainerapps.io/saved-restaurants/1/visits",
+      "status": 200,
+      "attempt": 1,
+      "cors": "https://afijoieu2024ui.z28.web.core.windows.net"
+    },
+    {
+      "url": "https://afijo-ieu2024-dining.wonderfulsmoke-a09dc47c.francecentral.azurecontainerapps.io/saved-restaurants/1/visits/1/bills/1",
+      "status": 200,
+      "attempt": 1,
+      "cors": "https://afijoieu2024ui.z28.web.core.windows.net"
+    }
+  ]
+}

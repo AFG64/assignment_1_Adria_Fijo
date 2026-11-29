@@ -15,3 +15,9 @@ AGENTS.md
 .ruff_cache/
 output/playwright/
 /infra/azure/main.json
+/output
+
+# Local course materials, preparation notes and generated review files
+/assignment_2_instructions/
+/docs/EXAM_GUIDE.md
+/tmp/

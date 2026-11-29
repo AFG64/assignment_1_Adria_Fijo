@@ -96,8 +96,8 @@ requirements.txt        Dependencies for the legacy application
 docs/README.md          Documentation index
 docs/assignment-1/      Legacy application instructions
 docs/assignment-2/      Current technical guides and course requirement references
-ADR.md, AI_USAGE.md     Student-owned process records
-output/pdf/             Existing Assignment 1 report
+ADR.md, AI_USAGE.md     Process records and student-reviewed explanations
+output/pdf/             Separate Assignment 1 and Assignment 2 reports
 ```
 
 Each service's requirements.txt is the pinned runtime manifest for its image.
@@ -126,8 +126,14 @@ pass before merge; a main merge starts the Azure release automatically. Keep
 meaningful commits with their actual timestamps. Ignore rules do not remove files
 already in Git history or untrack them automatically.
 
-Personal decisions, AI usage, explanations, report/disclosure and selected
-evidence are written by the student. See [ADRs](ADR.md) and [AI usage](AI_USAGE.md).
+Assignment 2 records, explanations, diagrams and report were drafted with Codex
+assistance and reviewed and approved by the student on 29 November 2026.
+See [submission access and version links](docs/assignment-2/SUBMISSION.md),
+[ADRs](ADR.md), [AI usage](AI_USAGE.md), the [report PDF](output/pdf/picky-assignment-2-report.pdf),
+[editable report](docs/assignment-2/REPORT.html), and
+[evidence index](docs/assignment-2/EVIDENCE_REVIEW.md).
+The submission access page discloses the two historical process shortfalls.
+The Assignment 1 report remains separate and unchanged.
 Local agent instructions and the working roadmap are intentionally ignored;
 they are not required to run the application or its CI. After the first 002
 deployment, capture and review its paired after evidence before another release.
