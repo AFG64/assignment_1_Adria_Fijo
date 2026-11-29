@@ -1,0 +1,11 @@
+TimeGenerated	ContainerApp	Revision	Log
+2026-11-27T20:57:25.26Z	afijo-ieu2024-restaurants	afijo-ieu2024-restaurants--latest	migrations committed applied=0
+2026-11-27T20:57:42.883Z	afijo-ieu2024-dining	afijo-ieu2024-dining--latest	migrations committed applied=1
+2026-11-27T20:57:42.883Z	afijo-ieu2024-dining	afijo-ieu2024-dining--latest	migration applied version=002_add_item_line_total.sql
+2026-11-27T22:04:20.495Z	afijo-ieu2024-restaurants	afijo-ieu2024-restaurants--latest	migrations committed applied=0
+2026-11-27T22:04:23.044Z	afijo-ieu2024-dining	afijo-ieu2024-dining--latest	migrations committed applied=0
+2026-11-28T04:16:35.19Z	afijo-ieu2024-restaurants	afijo-ieu2024-restaurants--latest	migrations committed applied=0
+2026-11-28T04:30:35.075Z	afijo-ieu2024-restaurants	afijo-ieu2024-restaurants--latest	migrations committed applied=0
+2026-11-28T05:38:26.886Z	afijo-ieu2024-restaurants	afijo-ieu2024-restaurants--latest	migrations committed applied=0
+2026-11-28T07:30:37.726Z	afijo-ieu2024-restaurants	afijo-ieu2024-restaurants--latest	migrations committed applied=0
+2026-11-28T07:31:12.869Z	afijo-ieu2024-dining	afijo-ieu2024-dining--latest	migrations committed applied=0
