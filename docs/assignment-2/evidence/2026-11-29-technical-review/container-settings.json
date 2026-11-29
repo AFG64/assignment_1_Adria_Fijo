@@ -1,0 +1,18 @@
+[
+  {
+    "cpu": 0.25,
+    "max": 1,
+    "memory": "0.5Gi",
+    "min": 0,
+    "mode": "Single",
+    "name": "afijo-ieu2024-restaurants"
+  },
+  {
+    "cpu": 0.25,
+    "max": 1,
+    "memory": "0.5Gi",
+    "min": 0,
+    "mode": "Single",
+    "name": "afijo-ieu2024-dining"
+  }
+]

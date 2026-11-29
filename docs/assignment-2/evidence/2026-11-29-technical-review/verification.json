@@ -1,0 +1,15 @@
+{
+  "checked_at": "2026-11-29T21:56:02.236140+00:00",
+  "source_sha": "a2c4db369a0d706fa835dad92f8d896aeceda8c4",
+  "application_changes": false,
+  "local_project": "picky-review",
+  "local_version_label": "local",
+  "unit_tests": 272,
+  "sql_http_suites": 7,
+  "original_checksum_entries_passed": 31,
+  "workflow_runs": 29,
+  "attempts": 29,
+  "failed_attempts": 0,
+  "report_pages": 5,
+  "no_publication_performed": true
+}

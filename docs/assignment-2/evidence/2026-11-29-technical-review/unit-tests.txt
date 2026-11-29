@@ -1,0 +1,26 @@
+........................................................................ [ 26%]
+........................................................................ [ 52%]
+........................................................................ [ 79%]
+........................................................                 [100%]
+================================ tests coverage ================================
+_______________ coverage: platform darwin, python 3.14.6-final-0 _______________
+
+Name                                Stmts   Miss  Cover
+-------------------------------------------------------
+backend/dining_history.py              71      3    96%
+backend/restaurant_domain.py          135      4    97%
+service_runtime/__init__.py             0      0   100%
+service_runtime/application.py         35      0   100%
+service_runtime/database.py            69      5    93%
+service_runtime/local_start.py         28      8    71%
+service_runtime/peer.py                42      0   100%
+services/dining/api.py                109      0   100%
+services/dining/store.py               63      0   100%
+services/restaurants/api.py           145      0   100%
+services/restaurants/catalog.py        56      0   100%
+services/restaurants/geocoding.py      22      0   100%
+services/restaurants/seed.py            6      0   100%
+-------------------------------------------------------
+TOTAL                                 781     20    97%
+Coverage JSON written to file coverage.json
+272 passed in 1.27s

@@ -1,0 +1,272 @@
+[
+  {
+    "at": "2026-11-29T21:53:03.141541+00:00",
+    "method": "POST",
+    "url": "http://localhost:8001/restaurants",
+    "request_body": {
+      "title": "Local failure evidence 0ff3b775"
+    },
+    "status": 201,
+    "headers": {
+      "Server": "gunicorn",
+      "Date": "Sun, 29 Nov 2026 21:53:03 GMT",
+      "Connection": "close",
+      "Content-Type": "application/json",
+      "Content-Length": "431",
+      "Vary": "Origin"
+    },
+    "body": {
+      "address": null,
+      "category_name": null,
+      "city": null,
+      "country_code": null,
+      "description": null,
+      "id": 21,
+      "image_url": null,
+      "latitude": null,
+      "longitude": null,
+      "menu": null,
+      "phone": null,
+      "postal_code": null,
+      "price": null,
+      "reviews_count": 0,
+      "saved": {
+        "id": 9,
+        "notes": null,
+        "rating": null,
+        "restaurant_id": 21,
+        "status": "want_to_go",
+        "would_go_back": null
+      },
+      "state": null,
+      "street": null,
+      "title": "Local failure evidence 0ff3b775",
+      "total_score": null,
+      "website": null
+    },
+    "elapsed_seconds": 0.052
+  },
+  {
+    "at": "2026-11-29T21:53:03.215847+00:00",
+    "method": "POST",
+    "url": "http://localhost:8002/saved-restaurants/9/visits",
+    "request_body": {
+      "visit_date": "2026-11-29",
+      "notes": "Synthetic outage capture"
+    },
+    "status": 201,
+    "headers": {
+      "Server": "gunicorn",
+      "Date": "Sun, 29 Nov 2026 21:53:03 GMT",
+      "Connection": "close",
+      "Content-Type": "application/json",
+      "Content-Length": "130",
+      "Vary": "Origin"
+    },
+    "body": {
+      "bills": [],
+      "id": 3,
+      "items": [],
+      "notes": "Synthetic outage capture",
+      "rating": null,
+      "saved_restaurant_id": 9,
+      "visit_date": "2026-11-29"
+    },
+    "elapsed_seconds": 0.074
+  },
+  {
+    "at": "2026-11-29T21:53:31.614120+00:00",
+    "method": "GET",
+    "url": "http://localhost:8002/health",
+    "request_body": null,
+    "status": 200,
+    "headers": {
+      "Server": "gunicorn",
+      "Date": "Sun, 29 Nov 2026 21:53:31 GMT",
+      "Connection": "close",
+      "Content-Type": "application/json",
+      "Content-Length": "44",
+      "Vary": "Origin"
+    },
+    "body": {
+      "db": "ok",
+      "status": "ok",
+      "version": "local"
+    },
+    "elapsed_seconds": 0.024
+  },
+  {
+    "at": "2026-11-29T21:53:31.624888+00:00",
+    "method": "GET",
+    "url": "http://localhost:8002/saved-restaurants/9/visits",
+    "request_body": null,
+    "status": 200,
+    "headers": {
+      "Server": "gunicorn",
+      "Date": "Sun, 29 Nov 2026 21:53:31 GMT",
+      "Connection": "close",
+      "Content-Type": "application/json",
+      "Content-Length": "132",
+      "Vary": "Origin"
+    },
+    "body": [
+      {
+        "bills": [],
+        "id": 3,
+        "items": [],
+        "notes": "Synthetic outage capture",
+        "rating": null,
+        "saved_restaurant_id": 9,
+        "visit_date": "2026-11-29"
+      }
+    ],
+    "elapsed_seconds": 0.011
+  },
+  {
+    "at": "2026-11-29T21:53:31.655265+00:00",
+    "method": "POST",
+    "url": "http://localhost:8002/saved-restaurants/9/visits",
+    "request_body": {
+      "visit_date": "2026-11-29"
+    },
+    "status": 503,
+    "headers": {
+      "Server": "gunicorn",
+      "Date": "Sun, 29 Nov 2026 21:53:31 GMT",
+      "Connection": "close",
+      "Content-Type": "application/json",
+      "Content-Length": "156",
+      "Vary": "Origin"
+    },
+    "body": {
+      "error": "peer_unavailable",
+      "message": "No visit recorded. Restaurant status may have changed; try again after checking the saved entry.",
+      "retryable": false
+    },
+    "elapsed_seconds": 0.03
+  },
+  {
+    "at": "2026-11-29T21:53:51.539441+00:00",
+    "method": "GET",
+    "url": "http://localhost:8001/health",
+    "request_body": null,
+    "status": 200,
+    "headers": {
+      "Server": "gunicorn",
+      "Date": "Sun, 29 Nov 2026 21:53:51 GMT",
+      "Connection": "close",
+      "Content-Type": "application/json",
+      "Content-Length": "44",
+      "Vary": "Origin"
+    },
+    "body": {
+      "db": "ok",
+      "status": "ok",
+      "version": "local"
+    },
+    "elapsed_seconds": 0.038
+  },
+  {
+    "at": "2026-11-29T21:53:51.609326+00:00",
+    "method": "POST",
+    "url": "http://localhost:8002/saved-restaurants/9/visits",
+    "request_body": {
+      "visit_date": "2026-11-29",
+      "notes": "Restored peer verification"
+    },
+    "status": 201,
+    "headers": {
+      "Server": "gunicorn",
+      "Date": "Sun, 29 Nov 2026 21:53:51 GMT",
+      "Connection": "close",
+      "Content-Type": "application/json",
+      "Content-Length": "132",
+      "Vary": "Origin"
+    },
+    "body": {
+      "bills": [],
+      "id": 4,
+      "items": [],
+      "notes": "Restored peer verification",
+      "rating": null,
+      "saved_restaurant_id": 9,
+      "visit_date": "2026-11-29"
+    },
+    "elapsed_seconds": 0.07
+  },
+  {
+    "at": "2026-11-29T21:53:51.645748+00:00",
+    "method": "DELETE",
+    "url": "http://localhost:8001/saved-restaurants/9",
+    "request_body": null,
+    "status": 204,
+    "headers": {
+      "Server": "gunicorn",
+      "Date": "Sun, 29 Nov 2026 21:53:51 GMT",
+      "Connection": "close",
+      "Content-Type": "text/html; charset=utf-8",
+      "Vary": "Origin"
+    },
+    "body": null,
+    "elapsed_seconds": 0.036
+  },
+  {
+    "at": "2026-11-29T21:53:51.656621+00:00",
+    "method": "GET",
+    "url": "http://localhost:8002/saved-restaurants/9/visits",
+    "request_body": null,
+    "status": 200,
+    "headers": {
+      "Server": "gunicorn",
+      "Date": "Sun, 29 Nov 2026 21:53:51 GMT",
+      "Connection": "close",
+      "Content-Type": "application/json",
+      "Content-Length": "3",
+      "Vary": "Origin"
+    },
+    "body": [],
+    "elapsed_seconds": 0.011
+  },
+  {
+    "at": "2026-11-29T21:53:51.907671+00:00",
+    "method": "GET",
+    "url": "http://localhost:8001/health",
+    "request_body": null,
+    "status": 200,
+    "headers": {
+      "Server": "gunicorn",
+      "Date": "Sun, 29 Nov 2026 21:53:51 GMT",
+      "Connection": "close",
+      "Content-Type": "application/json",
+      "Content-Length": "44",
+      "Vary": "Origin"
+    },
+    "body": {
+      "db": "ok",
+      "status": "ok",
+      "version": "local"
+    },
+    "elapsed_seconds": 0.01
+  },
+  {
+    "at": "2026-11-29T21:53:51.916722+00:00",
+    "method": "GET",
+    "url": "http://localhost:8002/health",
+    "request_body": null,
+    "status": 200,
+    "headers": {
+      "Server": "gunicorn",
+      "Date": "Sun, 29 Nov 2026 21:53:51 GMT",
+      "Connection": "close",
+      "Content-Type": "application/json",
+      "Content-Length": "44",
+      "Vary": "Origin"
+    },
+    "body": {
+      "db": "ok",
+      "status": "ok",
+      "version": "local"
+    },
+    "elapsed_seconds": 0.009
+  }
+]

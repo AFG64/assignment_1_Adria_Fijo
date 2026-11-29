@@ -1,0 +1,441 @@
+{
+  "checked_at": "2026-11-29T21:51:28.465334+00:00",
+  "total_count": 29,
+  "runs": [
+    {
+      "id": 46298861572,
+      "name": "Deploy main to Azure",
+      "attempts": [
+        {
+          "run_attempt": 1,
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a2c4db369a0d706fa835dad92f8d896aeceda8c4",
+          "created_at": "2026-11-29T19:05:08Z",
+          "updated_at": "2026-11-29T19:09:02Z",
+          "html_url": "https://github.com/AFG64/assignment_1_Adria_Fijo/actions/runs/46298861572"
+        }
+      ]
+    },
+    {
+      "id": 46298668465,
+      "name": "CI",
+      "attempts": [
+        {
+          "run_attempt": 1,
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "87cb20e86f090313809a4585c6b58a68362676e1",
+          "created_at": "2026-11-29T19:03:12Z",
+          "updated_at": "2026-11-29T19:04:50Z",
+          "html_url": "https://github.com/AFG64/assignment_1_Adria_Fijo/actions/runs/46298668465"
+        }
+      ]
+    },
+    {
+      "id": 46298639983,
+      "name": "CI",
+      "attempts": [
+        {
+          "run_attempt": 1,
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "87cb20e86f090313809a4585c6b58a68362676e1",
+          "created_at": "2026-11-29T19:02:55Z",
+          "updated_at": "2026-11-29T19:04:43Z",
+          "html_url": "https://github.com/AFG64/assignment_1_Adria_Fijo/actions/runs/46298639983"
+        }
+      ]
+    },
+    {
+      "id": 46066675912,
+      "name": "Deploy main to Azure",
+      "attempts": [
+        {
+          "run_attempt": 1,
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "ad03e5c610c60b6eba966a66f8c9bcfd649f2717",
+          "created_at": "2026-11-27T20:53:36Z",
+          "updated_at": "2026-11-27T20:57:58Z",
+          "html_url": "https://github.com/AFG64/assignment_1_Adria_Fijo/actions/runs/46066675912"
+        }
+      ]
+    },
+    {
+      "id": 46042363979,
+      "name": "CI",
+      "attempts": [
+        {
+          "run_attempt": 1,
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "ed295526afc0f703c1b4e9af223890cdd825e25c",
+          "created_at": "2026-11-27T17:30:25Z",
+          "updated_at": "2026-11-27T17:31:58Z",
+          "html_url": "https://github.com/AFG64/assignment_1_Adria_Fijo/actions/runs/46042363979"
+        }
+      ]
+    },
+    {
+      "id": 46042355202,
+      "name": "CI",
+      "attempts": [
+        {
+          "run_attempt": 1,
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "1006aa534fe6b8cbc743e4b674d4c50d03e12de9",
+          "created_at": "2026-11-27T17:30:21Z",
+          "updated_at": "2026-11-27T17:32:07Z",
+          "html_url": "https://github.com/AFG64/assignment_1_Adria_Fijo/actions/runs/46042355202"
+        }
+      ]
+    },
+    {
+      "id": 46042350524,
+      "name": "CI",
+      "attempts": [
+        {
+          "run_attempt": 1,
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "ed295526afc0f703c1b4e9af223890cdd825e25c",
+          "created_at": "2026-11-27T17:30:19Z",
+          "updated_at": "2026-11-27T17:31:56Z",
+          "html_url": "https://github.com/AFG64/assignment_1_Adria_Fijo/actions/runs/46042350524"
+        }
+      ]
+    },
+    {
+      "id": 44720653840,
+      "name": "Deploy main to Azure",
+      "attempts": [
+        {
+          "run_attempt": 1,
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "0d313d7b08ea4ba5ed79b4f47ba7ca660c37ad6a",
+          "created_at": "2026-11-20T10:36:20Z",
+          "updated_at": "2026-11-20T10:39:55Z",
+          "html_url": "https://github.com/AFG64/assignment_1_Adria_Fijo/actions/runs/44720653840"
+        }
+      ]
+    },
+    {
+      "id": 44720345578,
+      "name": "CI",
+      "attempts": [
+        {
+          "run_attempt": 1,
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a8f1f15d3af4ca21d307b0058f4a946d4ce43cd7",
+          "created_at": "2026-11-20T10:34:13Z",
+          "updated_at": "2026-11-20T10:35:56Z",
+          "html_url": "https://github.com/AFG64/assignment_1_Adria_Fijo/actions/runs/44720345578"
+        }
+      ]
+    },
+    {
+      "id": 44720334467,
+      "name": "CI",
+      "attempts": [
+        {
+          "run_attempt": 1,
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a8f1f15d3af4ca21d307b0058f4a946d4ce43cd7",
+          "created_at": "2026-11-20T10:34:08Z",
+          "updated_at": "2026-11-20T10:35:57Z",
+          "html_url": "https://github.com/AFG64/assignment_1_Adria_Fijo/actions/runs/44720334467"
+        }
+      ]
+    },
+    {
+      "id": 44720329766,
+      "name": "CI",
+      "attempts": [
+        {
+          "run_attempt": 1,
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "0afb5c4d3ddd7ad75129b4d0555fdea355b31a80",
+          "created_at": "2026-11-20T10:34:06Z",
+          "updated_at": "2026-11-20T10:35:47Z",
+          "html_url": "https://github.com/AFG64/assignment_1_Adria_Fijo/actions/runs/44720329766"
+        }
+      ]
+    },
+    {
+      "id": 44657901197,
+      "name": "Deploy main to Azure",
+      "attempts": [
+        {
+          "run_attempt": 1,
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "7e2e02a84ef1bbea7944b2cd86e5aaab19fcbb4b",
+          "created_at": "2026-11-20T02:02:15Z",
+          "updated_at": "2026-11-20T02:05:44Z",
+          "html_url": "https://github.com/AFG64/assignment_1_Adria_Fijo/actions/runs/44657901197"
+        }
+      ]
+    },
+    {
+      "id": 44641811096,
+      "name": "CI",
+      "attempts": [
+        {
+          "run_attempt": 1,
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "b9464b79334bad939b5023c1c2997ecdb150fb15",
+          "created_at": "2026-11-19T23:56:48Z",
+          "updated_at": "2026-11-19T23:58:19Z",
+          "html_url": "https://github.com/AFG64/assignment_1_Adria_Fijo/actions/runs/44641811096"
+        }
+      ]
+    },
+    {
+      "id": 44641741405,
+      "name": "CI",
+      "attempts": [
+        {
+          "run_attempt": 1,
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "b9464b79334bad939b5023c1c2997ecdb150fb15",
+          "created_at": "2026-11-19T23:56:16Z",
+          "updated_at": "2026-11-19T23:57:48Z",
+          "html_url": "https://github.com/AFG64/assignment_1_Adria_Fijo/actions/runs/44641741405"
+        }
+      ]
+    },
+    {
+      "id": 44640494444,
+      "name": "Deploy main to Azure",
+      "attempts": [
+        {
+          "run_attempt": 1,
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "aa656e31904fb5b2b84322a5e15dc30f053d18a3",
+          "created_at": "2026-11-19T23:46:53Z",
+          "updated_at": "2026-11-19T23:51:12Z",
+          "html_url": "https://github.com/AFG64/assignment_1_Adria_Fijo/actions/runs/44640494444"
+        }
+      ]
+    },
+    {
+      "id": 44640075737,
+      "name": "CI",
+      "attempts": [
+        {
+          "run_attempt": 1,
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "3d5b19a5826b47933923c5e5e92b5dc1d1f7e98c",
+          "created_at": "2026-11-19T23:43:49Z",
+          "updated_at": "2026-11-19T23:45:36Z",
+          "html_url": "https://github.com/AFG64/assignment_1_Adria_Fijo/actions/runs/44640075737"
+        }
+      ]
+    },
+    {
+      "id": 44639930326,
+      "name": "CI",
+      "attempts": [
+        {
+          "run_attempt": 1,
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "3d5b19a5826b47933923c5e5e92b5dc1d1f7e98c",
+          "created_at": "2026-11-19T23:42:44Z",
+          "updated_at": "2026-11-19T23:44:20Z",
+          "html_url": "https://github.com/AFG64/assignment_1_Adria_Fijo/actions/runs/44639930326"
+        }
+      ]
+    },
+    {
+      "id": 44577249372,
+      "name": "CI baseline",
+      "attempts": [
+        {
+          "run_attempt": 1,
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "dbd1d9f8a4f460451467453878dc29acaf97b986",
+          "created_at": "2026-11-19T17:26:45Z",
+          "updated_at": "2026-11-19T17:28:26Z",
+          "html_url": "https://github.com/AFG64/assignment_1_Adria_Fijo/actions/runs/44577249372"
+        }
+      ]
+    },
+    {
+      "id": 44345249610,
+      "name": "CI baseline",
+      "attempts": [
+        {
+          "run_attempt": 1,
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "61b950e9281b2eddbe76746ca3652b9449dbea1b",
+          "created_at": "2026-11-18T16:16:13Z",
+          "updated_at": "2026-11-18T16:18:02Z",
+          "html_url": "https://github.com/AFG64/assignment_1_Adria_Fijo/actions/runs/44345249610"
+        }
+      ]
+    },
+    {
+      "id": 44082646066,
+      "name": "CI baseline",
+      "attempts": [
+        {
+          "run_attempt": 1,
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "aa8a5cb70db1af166e9599cdfa44f42cf4fee2d6",
+          "created_at": "2026-11-17T12:23:15Z",
+          "updated_at": "2026-11-17T12:24:18Z",
+          "html_url": "https://github.com/AFG64/assignment_1_Adria_Fijo/actions/runs/44082646066"
+        }
+      ]
+    },
+    {
+      "id": 44082380381,
+      "name": "CI baseline",
+      "attempts": [
+        {
+          "run_attempt": 1,
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "f1aab08cb4a7d60b0fed5aaa8d07f826691abe48",
+          "created_at": "2026-11-17T12:21:33Z",
+          "updated_at": "2026-11-17T12:22:55Z",
+          "html_url": "https://github.com/AFG64/assignment_1_Adria_Fijo/actions/runs/44082380381"
+        }
+      ]
+    },
+    {
+      "id": 44082336648,
+      "name": "CI baseline",
+      "attempts": [
+        {
+          "run_attempt": 1,
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "f1aab08cb4a7d60b0fed5aaa8d07f826691abe48",
+          "created_at": "2026-11-17T12:21:16Z",
+          "updated_at": "2026-11-17T12:22:22Z",
+          "html_url": "https://github.com/AFG64/assignment_1_Adria_Fijo/actions/runs/44082336648"
+        }
+      ]
+    },
+    {
+      "id": 44082261839,
+      "name": "CI baseline",
+      "attempts": [
+        {
+          "run_attempt": 1,
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "6802272ef6e10e738dc29636f73a382f99b966a3",
+          "created_at": "2026-11-17T12:20:46Z",
+          "updated_at": "2026-11-17T12:21:40Z",
+          "html_url": "https://github.com/AFG64/assignment_1_Adria_Fijo/actions/runs/44082261839"
+        }
+      ]
+    },
+    {
+      "id": 44082031252,
+      "name": "CI baseline",
+      "attempts": [
+        {
+          "run_attempt": 1,
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "717f38fbe3c91852879657d5cfd6bcf38ca731dd",
+          "created_at": "2026-11-17T12:19:18Z",
+          "updated_at": "2026-11-17T12:20:15Z",
+          "html_url": "https://github.com/AFG64/assignment_1_Adria_Fijo/actions/runs/44082031252"
+        }
+      ]
+    },
+    {
+      "id": 43959110968,
+      "name": "CI baseline",
+      "attempts": [
+        {
+          "run_attempt": 1,
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "717f38fbe3c91852879657d5cfd6bcf38ca731dd",
+          "created_at": "2026-11-16T21:20:38Z",
+          "updated_at": "2026-11-16T21:21:41Z",
+          "html_url": "https://github.com/AFG64/assignment_1_Adria_Fijo/actions/runs/43959110968"
+        }
+      ]
+    },
+    {
+      "id": 43929117915,
+      "name": "CI baseline",
+      "attempts": [
+        {
+          "run_attempt": 1,
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "602f3b57ffef8938180280cce6093afe3b1ec791",
+          "created_at": "2026-11-16T18:28:09Z",
+          "updated_at": "2026-11-16T18:29:12Z",
+          "html_url": "https://github.com/AFG64/assignment_1_Adria_Fijo/actions/runs/43929117915"
+        }
+      ]
+    },
+    {
+      "id": 43928296469,
+      "name": "CI baseline",
+      "attempts": [
+        {
+          "run_attempt": 1,
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "6a080a3ea5df2e6a1723d49ecde1d2b7c118476f",
+          "created_at": "2026-11-16T18:23:28Z",
+          "updated_at": "2026-11-16T18:24:25Z",
+          "html_url": "https://github.com/AFG64/assignment_1_Adria_Fijo/actions/runs/43928296469"
+        }
+      ]
+    },
+    {
+      "id": 43928120825,
+      "name": "CI baseline",
+      "attempts": [
+        {
+          "run_attempt": 1,
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "602f3b57ffef8938180280cce6093afe3b1ec791",
+          "created_at": "2026-11-16T18:22:24Z",
+          "updated_at": "2026-11-16T18:23:17Z",
+          "html_url": "https://github.com/AFG64/assignment_1_Adria_Fijo/actions/runs/43928120825"
+        }
+      ]
+    },
+    {
+      "id": 43923134676,
+      "name": "CI baseline",
+      "attempts": [
+        {
+          "run_attempt": 1,
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "602f3b57ffef8938180280cce6093afe3b1ec791",
+          "created_at": "2026-11-16T17:53:47Z",
+          "updated_at": "2026-11-16T17:54:47Z",
+          "html_url": "https://github.com/AFG64/assignment_1_Adria_Fijo/actions/runs/43923134676"
+        }
+      ]
+    }
+  ]
+}

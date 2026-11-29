@@ -1,0 +1,118 @@
+
+CHECK check_stack
+picky_restaurants: migration no-op, own read/write, peer denied, persistence marker ready
+picky_dining: migration no-op, own read/write, peer denied, persistence marker ready
+ Container picky-review-restaurants-1  Restarting
+ Container picky-review-dining-1  Restarting
+ Container picky-review-dining-1  Started
+ Container picky-review-restaurants-1  Started
+Restart retained marker
+Restart retained marker
+Local stack integration checks passed
+
+CHECK check_item_migration
+Disposable recovery: failed DDL/data/ledger rolled back; edited/missing applied migrations rejected; new forward migration and repeat no-op passed
+Populated 001 to 002: original rows/PDF/ledger retained; persisted totals, null/zero/fraction/max inputs, new writes and repeat no-op passed
+
+CHECK check_restaurant_api
+Seed rerun: unchanged row count
+Restaurant SQL HTTP workflows passed
+
+CHECK check_dining_sql
+Dining SQL: repeat transfer, conflict rollback, identity continuation, scoped items/bills, binary persistence and migration no-op passed
+ Container picky-review-dining-1  Restarting
+ Container picky-review-dining-1  Started
+ Container picky-review-sql-1  Running
+ Container picky-review-dining-1  Running
+ Container picky-review-db-init-1  Starting
+ Container picky-review-db-init-1  Started
+ Container picky-review-db-init-1  Waiting
+ Container picky-review-sql-1  Waiting
+ Container picky-review-db-init-1  Exited
+ Container picky-review-sql-1  Healthy
+ Container picky-review-dining-1  Waiting
+ Container picky-review-sql-1  Waiting
+ Container picky-review-db-init-1  Waiting
+ Container picky-review-db-init-1  Exited
+ Container picky-review-sql-1  Healthy
+ Container picky-review-dining-1  Healthy
+Dining restart retained exact SQL bill bytes
+Restaurant SQL: IDs, relationships and repeat transfer passed
+
+CHECK check_seam
+ Container picky-review-restaurants-1  Stopping
+ Container picky-review-restaurants-1  Stopped
+ Container picky-review-sql-1  Running
+ Container picky-review-db-init-1  Starting
+ Container picky-review-db-init-1  Started
+ Container picky-review-db-init-1  Waiting
+ Container picky-review-sql-1  Waiting
+ Container picky-review-db-init-1  Exited
+ Container picky-review-sql-1  Healthy
+ Container picky-review-restaurants-1  Starting
+ Container picky-review-restaurants-1  Started
+ Container picky-review-db-init-1  Waiting
+ Container picky-review-restaurants-1  Waiting
+ Container picky-review-sql-1  Waiting
+ Container picky-review-sql-1  Healthy
+ Container picky-review-db-init-1  Exited
+ Container picky-review-restaurants-1  Healthy
+ Container picky-review-dining-1  Stopping
+ Container picky-review-dining-1  Stopped
+ Container picky-review-sql-1  Running
+ Container picky-review-db-init-1  Starting
+ Container picky-review-db-init-1  Started
+ Container picky-review-db-init-1  Waiting
+ Container picky-review-sql-1  Waiting
+ Container picky-review-db-init-1  Exited
+ Container picky-review-sql-1  Healthy
+ Container picky-review-dining-1  Starting
+ Container picky-review-dining-1  Started
+ Container picky-review-dining-1  Waiting
+ Container picky-review-sql-1  Waiting
+ Container picky-review-db-init-1  Waiting
+ Container picky-review-db-init-1  Exited
+ Container picky-review-sql-1  Healthy
+ Container picky-review-dining-1  Healthy
+ Container picky-review-sql-1  Running
+ Container picky-review-restaurants-1  Running
+ Container picky-review-db-init-1  Starting
+ Container picky-review-db-init-1  Started
+ Container picky-review-sql-1  Waiting
+ Container picky-review-db-init-1  Waiting
+ Container picky-review-db-init-1  Exited
+ Container picky-review-sql-1  Healthy
+ Container picky-review-sql-1  Waiting
+ Container picky-review-db-init-1  Waiting
+ Container picky-review-restaurants-1  Waiting
+ Container picky-review-db-init-1  Exited
+ Container picky-review-sql-1  Healthy
+ Container picky-review-restaurants-1  Healthy
+ Container picky-review-sql-1  Running
+ Container picky-review-dining-1  Running
+ Container picky-review-db-init-1  Starting
+ Container picky-review-db-init-1  Started
+ Container picky-review-sql-1  Waiting
+ Container picky-review-db-init-1  Waiting
+ Container picky-review-db-init-1  Exited
+ Container picky-review-sql-1  Healthy
+ Container picky-review-sql-1  Waiting
+ Container picky-review-db-init-1  Waiting
+ Container picky-review-dining-1  Waiting
+ Container picky-review-db-init-1  Exited
+ Container picky-review-dining-1  Healthy
+ Container picky-review-sql-1  Healthy
+Seam passed: real visit coordination, stopped peers, explicit partial deletion, retry cleanup, concurrent create/delete
+
+CHECK check_azure_roles
+restaurants: Azure-style least-privilege SQL checks passed
+dining: Azure-style least-privilege SQL checks passed
+
+CHECK check_baseline_local
+ Container picky-review-sql-1  Stopping
+ Container picky-review-sql-1  Stopped
+ Container picky-review-db-init-1  Starting
+ Container picky-review-db-init-1  Started
+ Container picky-review-sql-1  Starting
+ Container picky-review-sql-1  Started
+Baseline recovery: own SQL down503/recovered200, versioned request logs, unchanged IDs/item total/PDF bytes, repeated workflow and CORS passed

@@ -1,0 +1,12 @@
+ Container picky-review-restaurants-1  Stopping
+ Container picky-review-restaurants-1  Stopped
+Stopped peer captured; waiting for UI screenshot
+ Container picky-review-db-init-1  Starting
+ Container picky-review-db-init-1  Started
+ Container picky-review-db-init-1  Waiting
+ Container picky-review-sql-1  Waiting
+ Container picky-review-db-init-1  Exited
+ Container picky-review-sql-1  Healthy
+ Container picky-review-restaurants-1  Starting
+ Container picky-review-restaurants-1  Started
+Peer restored, recovery 201 and synthetic cleanup confirmed

@@ -28,7 +28,7 @@ services:
       DATABASE_URL: {secret: true, description: Own restaurant SQL database connection string}
       VERSION: {default: local, description: Git SHA injected by the image build/deployment}
       UI_ORIGIN: {default: 'http://localhost:8080', description: Single allowed browser origin}
-      DINING_URL: {default: 'http://dining:8000', description: Dining API base URL in compose}
+      DINING_URL: {default: '', description: Required peer base URL; compose supplies http://dining:8000 and CD supplies the live HTTPS URL}
       DINING_TIMEOUT_S: {default: 2, description: Timeout in seconds for each dining HTTP call}
       GEOCODER_BASE_URL: {default: 'https://nominatim.openstreetmap.org', description: Address lookup provider base URL}
       GEOCODER_TIMEOUT_S: {default: 5, description: Bounded address lookup timeout in seconds}
@@ -53,7 +53,7 @@ services:
       DATABASE_URL: {secret: true, description: Own dining SQL database connection string}
       VERSION: {default: local, description: Git SHA injected by the image build/deployment}
       UI_ORIGIN: {default: 'http://localhost:8080', description: Single allowed browser origin}
-      RESTAURANTS_URL: {default: 'http://restaurants:8000', description: Restaurant API base URL in compose}
+      RESTAURANTS_URL: {default: '', description: Required peer base URL; compose supplies http://restaurants:8000 and CD supplies the live HTTPS URL}
       RESTAURANTS_TIMEOUT_S: {default: 2, description: Timeout in seconds for each restaurant HTTP call}
     calls:
       - service: restaurants
